@@ -1,4 +1,4 @@
-# Printer Scanner Download for Windows 10/11 — Setup Guide
+# Printer Scanner Download for Windows 10/11
 
 ![version](https://img.shields.io/badge/version-Latest-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![guide](https://img.shields.io/badge/guide-Windows_setup-informational)
 
@@ -52,23 +52,23 @@ More Windows package notes: [appzorix.pro](https://appzorix.pro/printer-scanner/
 
 > Screenshots show the Windows UI; labels can vary by build.
 
-![Printer Scanner Windows UI — ps-devices.jpg](https://raw.githubusercontent.com/apvydqsm/printer-scanner-guide/main/docs/images/ps-devices.jpg)
+![Printer Scanner Windows UI — ps-devices.jpg](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-devices.jpg)
 
 *Printer Scanner interface screenshot (ps-devices.jpg).*
 
-![Printer Scanner Windows UI — ps-export.jpg](https://raw.githubusercontent.com/apvydqsm/printer-scanner-guide/main/docs/images/ps-export.jpg)
+![Printer Scanner Windows UI — ps-export.jpg](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-export.jpg)
 
 *Printer Scanner interface screenshot (ps-export.jpg).*
 
-![Printer Scanner Windows UI — ps-main.jpg](https://raw.githubusercontent.com/apvydqsm/printer-scanner-guide/main/docs/images/ps-main.jpg)
+![Printer Scanner Windows UI — ps-main.jpg](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-main.jpg)
 
 *Printer Scanner interface screenshot (ps-main.jpg).*
 
-![Printer Scanner Windows UI — ps-scan.jpg](https://raw.githubusercontent.com/apvydqsm/printer-scanner-guide/main/docs/images/ps-scan.jpg)
+![Printer Scanner Windows UI — ps-scan.jpg](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-scan.jpg)
 
 *Printer Scanner interface screenshot (ps-scan.jpg).*
 
-![Printer Scanner Windows UI — ps-settings.jpg](https://raw.githubusercontent.com/apvydqsm/printer-scanner-guide/main/docs/images/ps-settings.jpg)
+![Printer Scanner Windows UI — ps-settings.jpg](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-settings.jpg)
 
 *Printer Scanner interface screenshot (ps-settings.jpg).*
 
@@ -96,8 +96,8 @@ Discovery depends on the printer answering on the LAN. Guest Wi-Fi isolation, VL
 ## Useful Links
 
 - ⬇ **[Printer Scanner download (this site)](https://appzorix.pro/printer-scanner/)** — Windows package + setup notes
-- 📄 **[GitHub Pages mirror](https://apvydqsm.github.io/printer-scanner-guide/)** — Indexed HTML guide
-- 📦 **[Source README repo](https://github.com/apvydqsm/printer-scanner-guide)** — This documentation repository
+- 📄 **[GitHub Pages mirror](https://apvydqsm.github.io/printer-scanner-download/)** — Indexed HTML guide
+- 📦 **[Source README repo](https://github.com/apvydqsm/printer-scanner-download)** — This documentation repository
 
 ## Disclaimer
 
