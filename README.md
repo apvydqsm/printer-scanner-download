@@ -9,7 +9,7 @@ Looking for a **Printer Scanner download** on Windows? **Printer Scanner** helps
 Use it when search queries like **printer scanner download**, **printer scanner**, or **scanner download** lead you here—especially if you want a lightweight Windows tool instead of a full print-server suite.
 
 <p align="center">
-  <a href="https://appzorix.pro/printer-scanner/">
+  <a href="https://github.com/apvydqsm/printer-scanner-download/releases">
     <img src="https://img.shields.io/badge/DOWNLOAD-Printer_Scanner_Windows-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="printer scanner download for Windows">
   </a>
 </p>
@@ -38,7 +38,7 @@ Use it when search queries like **printer scanner download**, **printer scanner*
 3. Launch the app and start a network scan for printers.
 4. Open a discovered device page or add the queue in Windows Settings if needed.
 
-More Windows package notes: [appzorix.pro](https://appzorix.pro/printer-scanner/).
+More Windows package notes: [Printer Scanner download](https://github.com/apvydqsm/printer-scanner-download/releases).
 
 ## What it does
 
@@ -95,7 +95,7 @@ Discovery depends on the printer answering on the LAN. Guest Wi-Fi isolation, VL
 
 ## Useful Links
 
-- ⬇ **[Printer Scanner download (this site)](https://appzorix.pro/printer-scanner/)** — Windows package + setup notes
+- ⬇ **[Printer Scanner download (official)](https://github.com/apvydqsm/printer-scanner-download/releases)** — Windows package + setup notes
 - 📄 **[GitHub Pages mirror](https://apvydqsm.github.io/printer-scanner-download/)** — Indexed HTML guide
 - 📦 **[Source README repo](https://github.com/apvydqsm/printer-scanner-download)** — This documentation repository
 
