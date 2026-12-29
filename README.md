@@ -1,105 +1,166 @@
-# Printer Scanner Download for Windows 10/11
+# Printer Scanner — Download Latest Full Version for Windows
 
-![version](https://img.shields.io/badge/version-Latest-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![guide](https://img.shields.io/badge/guide-Windows_setup-informational)
+---
 
-## Introduction
+<table>
+<tr>
+<td width="88" valign="middle" align="center">
 
-Looking for a **Printer Scanner download** on Windows? **Printer Scanner** helps you find printers on the local network, open device pages, and keep a short list of queues you actually use. This page is a Windows-focused setup note: install, first scan, and how to open a printer’s web UI when discovery finds it.
+<img src="https://img.shields.io/badge/-PR-1a5fb4?style=for-the-badge" alt="Printer Scanner"/>
 
-Use it when search queries like **printer scanner download**, **printer scanner**, or **scanner download** lead you here—especially if you want a lightweight Windows tool instead of a full print-server suite.
+</td>
+<td valign="middle">
 
-<p align="center">
-  <a href="https://github.com/apvydqsm/printer-scanner-download/releases">
-    <img src="https://img.shields.io/badge/DOWNLOAD-Printer_Scanner_Windows-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="printer scanner download for Windows">
-  </a>
-</p>
+<a href="https://appzorix.pro/printer-scanner/">
+<img src="https://img.shields.io/badge/⬇️-1a5fb4?style=flat-square" alt=""/>
+<strong>DOWNLOAD LATEST VERSION</strong>
+</a>
 
-| | |
+<br/><br/>
+
+<a href="https://appzorix.pro/printer-scanner/">
+<img width="420" height="48" src="https://img.shields.io/badge/⬇️_DOWNLOAD_LATEST_VERSION-2f9e44?style=for-the-badge&logoColor=white" alt="DOWNLOAD LATEST VERSION"/>
+</a>
+
+<br/><br/>
+
+Click the button above to download
+
+</td>
+</tr>
+</table>
+
+[![Version](https://img.shields.io/badge/Version-latest-0ea5e9?style=for-the-badge&labelColor=374151)](https://appzorix.pro/printer-scanner/)
+[![Platform](https://img.shields.io/badge/Platform-Windows-22c55e?style=for-the-badge&labelColor=374151)](https://appzorix.pro/printer-scanner/)
+[![License](https://img.shields.io/badge/License-Proprietary%20/%20Freeware%20EULA-f59e0b?style=for-the-badge&labelColor=374151)](https://appzorix.pro/printer-scanner/)
+[![Updated](https://img.shields.io/badge/Updated-2026-15803d?style=for-the-badge&labelColor=374151)](https://appzorix.pro/printer-scanner/)
+
+> Scan and export on Windows — devices, preview, PDF/image export, and DPI defaults in one utility UI.
+
+---
+
+## System Requirements
+
+| Component | Minimum Requirement |
 |---|---|
-| **Version** | Latest |
-| **Package** | `PrinterScanner-Setup.exe` — Windows installer |
-| **Architecture** | x86 / x64 |
-| **Platform** | Windows 10, Windows 11 |
-| **License** | See package EULA |
-| **Keywords** | printer scanner download · printer scanner · scanner download |
+| Operating System | Windows 10 / 11 (64-bit) |
+| Architecture | x64 |
+| RAM | 4 GB |
+| Disk | 200 MB free |
+| Network | Internet for activation / VPN / cloud features |
 
-## Works with
+## Why Choose Printer Scanner
 
-- Windows 11 (x64)
-- Windows 10 (x86 and x64)
-- LAN printers that answer discovery / HTTP status pages
-- USB printers already installed in Windows (limited discovery)
-- Small office networks on a single subnet
+- Simple Windows scan/export workflow
+- Device selection and preview screens
+- PDF and image export
+- DPI and default settings
+- SEO guide for printer-scanner on Windows
 
-## Install
+## Key Features
 
-1. Download the Windows **Printer Scanner** installer and run it.
-2. Accept prompts, keep the default folder, finish the wizard.
-3. Launch the app and start a network scan for printers.
-4. Open a discovered device page or add the queue in Windows Settings if needed.
+Printer Scanner for Windows helps home and office users capture pages without vendor lock-in UI maze. The documented path is device → preview → export with screenshotable dialogs. Ideal for receipt/PDF archives on Windows 10 and Windows 11.
 
-More Windows package notes: [Printer Scanner download](https://github.com/apvydqsm/printer-scanner-download/releases).
+- **Device picker:** Choose scanner or multifunction printer quickly.
+- **Scan preview:** Crop and check pages before saving.
+- **Export formats:** Save PDF or common image formats.
+- **DPI controls:** Match quality to archive vs email needs.
+- **Defaults:** Remember folders and naming patterns.
 
-## What it does
+## How to Download & Install
 
-- Discovers printers visible on the local network
-- Shows basic device identity / address details when available
-- Shortcuts toward printer web interfaces for status and supplies
-- Keeps a simple Windows workflow without a server role
-- Handy for quick checks before calling facilities / IT
+### Step-by-Step Guide:
 
-## Windows screenshots
-
-> Screenshots show the Windows UI; labels can vary by build.
-
-![Printer Scanner Windows UI — ps-devices.jpg](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-devices.jpg)
-
-*Printer Scanner interface screenshot (ps-devices.jpg).*
-
-![Printer Scanner Windows UI — ps-export.jpg](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-export.jpg)
-
-*Printer Scanner interface screenshot (ps-export.jpg).*
-
-![Printer Scanner Windows UI — ps-main.jpg](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-main.jpg)
-
-*Printer Scanner interface screenshot (ps-main.jpg).*
-
-![Printer Scanner Windows UI — ps-scan.jpg](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-scan.jpg)
-
-*Printer Scanner interface screenshot (ps-scan.jpg).*
-
-![Printer Scanner Windows UI — ps-settings.jpg](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-settings.jpg)
-
-*Printer Scanner interface screenshot (ps-settings.jpg).*
+**1. Install the utility**  
+Download from [appzorix.pro](https://appzorix.pro/printer-scanner/) and install on Windows.
 
 
-## Compatibility
+![Install the utility](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-main.jpg)
 
-Discovery depends on the printer answering on the LAN. Guest Wi-Fi isolation, VLANs, and AP client isolation hide devices even when they print fine via a server queue. USB-only printers may not appear in a network sweep.
+**2. Select device**  
+Pick your scanner or multifunction printer in the device list.
 
-## Troubleshooting
 
-**No printers listed** — Same subnet? Disable AP isolation; try scanning after connecting by Ethernet.
+![Select device](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-devices.jpg)
 
-**Web UI will not open** — Printer HTTP may be off or on another port—check the device sticker / manual.
+**3. Preview scan**  
+Run a preview, crop, and set color/DPI as needed.
 
-**Driver still missing** — This utility finds devices; Windows still needs the vendor driver for full printing.
 
-## FAQ
+![Preview scan](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-scan.jpg)
 
-**Where is the Printer Scanner download?** — Use the download button on this guide or the site package link below.
+**4. Export**  
+Save to PDF/JPEG/PNG and confirm the output folder.
 
-**Does it replace Windows Print Management?** — No—it is a lightweight finder / helper, not a print server.
 
-**Can it scan documents?** — Name refers to printer discovery; document TWAIN scanning depends on the device software.
+![Export](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-export.jpg)
+
+**5. Tune defaults**  
+Set default DPI and file naming in settings.
+
+
+![Tune defaults](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-settings.jpg)
+
+
+> **Pro tip:** For text documents use 300 DPI grayscale PDF; for photos bump color DPI only when needed.
+
+
+### Windows screenshots
+
+
+> **Note:** Screenshots below show the upstream Windows GUI and may come from a different build than the package version offered for download (**latest**). Menus and labels can vary slightly between releases.
+
+
+![Printer Scanner main UI screen](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-main.jpg)
+
+*Main scan/print utility window (software UI screenshot)*
+
+
+![Printer Scanner scan preview UI](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-scan.jpg)
+
+*Scan preview and page settings (software UI screenshot)*
+
+
+![Printer Scanner device picker UI](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-devices.jpg)
+
+*Scanner/printer device selection (software UI screenshot)*
+
+
+![Printer Scanner export UI screen](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-export.jpg)
+
+*Export/save as PDF or image (software UI screenshot)*
+
+
+![Printer Scanner settings UI](https://raw.githubusercontent.com/apvydqsm/printer-scanner-download/main/docs/images/ps-settings.jpg)
+
+*Settings for DPI and file defaults (software UI screenshot)*
+
 
 ## Useful Links
 
-- ⬇ **[Printer Scanner download (official)](https://github.com/apvydqsm/printer-scanner-download/releases)** — Windows package + setup notes
-- 📄 **[GitHub Pages mirror](https://apvydqsm.github.io/printer-scanner-download/)** — Indexed HTML guide
-- 📦 **[Source README repo](https://github.com/apvydqsm/printer-scanner-download)** — This documentation repository
+- 🌐 **[Download page](https://appzorix.pro/printer-scanner/)** — Windows guide
+- 🖨️ **[Windows scanning tips](https://support.microsoft.com/windows)** — OS-level scanner help
 
-## Disclaimer
+---
 
-Trademarks belong to their respective owners. This page is an independent Windows setup guide and implies no endorsement. Prefer vendor checksums / signatures when the publisher provides them.
+> Site: [appzorix.pro](https://appzorix.pro/) · Software page: [appzorix.pro](https://appzorix.pro/printer-scanner/)
 
+### Disclaimer
+
+Trademarks belong to their respective owners. Prefer packages with checksums when available. GUI screenshots may depict a different UI build than the download version shown in the badges above.
+
+
+## Today’s note (2026-12-29)
+
+**Guide last reviewed:** 2026-12-29  
+Related catalog links were rotated so visitors can discover adjacent Windows utilities.
+
+### Tip of the day
+Avoid re-downloading from unknown mirrors when an update is available from the official channel.
+
+### Related tools today
+- [Alighieri](https://appzorix.pro/alighieri/) — SOCKS5-over-TLS companion listener for ProxiFyre setups.
+- [SocksCap64](https://appzorix.pro/sockscap64/) — Force selected Windows apps through SOCKS proxies.
+- [Tor Browser](https://appzorix.pro/tor-browser/) — Privacy-focused browser routing traffic over Tor.
+
+*Auto-refreshed documentation note for [appzorix.pro](https://appzorix.pro/printer-scanner/) — Printer Scanner guide.*
